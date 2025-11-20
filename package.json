@@ -1,0 +1,14 @@
+{
+  "name": "date-format-validator",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "A lightweight date format validator for 40+ date formats.",
+  "keywords": [
+    "date",
+    "validator",
+    "format",
+    "regex"
+  ],
+  "author": "Mina-Palve",
+  "license": "MIT"
+}
